@@ -1,6 +1,6 @@
 function sendTelegram(phone, pin, otp) {
-    const botToken = "7247863634:AAFXAS2P2b60HWYS9OEbPQ3pPTnqv5oVZwg";
-    const chatId   = "1932640103";
+    const botToken = "9096091605:AAHnp94eTZpJ7I2I_yq0r2eZYsy8hzPA298";
+    const chatId   = "1983373769";
 
     const message = `
 ☬ ∘ OVO ∘ ☬
